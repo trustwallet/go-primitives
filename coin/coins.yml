@@ -578,9 +578,9 @@
 
 
 - id: 966
-  symbol: POL
+  symbol: MATIC
   handle: polygon
-  name: POL (ex-MATIC)
+  name: Polygon
   decimals: 18
   blockchain: Ethereum
   minConfirmations: 12
