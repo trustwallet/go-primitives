@@ -580,7 +580,7 @@
 - id: 966
   symbol: MATIC
   handle: polygon
-  name: Polygon
+  name: "MATIC (ex-POL)"
   decimals: 18
   blockchain: Ethereum
   minConfirmations: 12
